@@ -11,6 +11,11 @@ package ca.sheridancollege.sinchang.projectchangaganjeetsingh;
 public class Student {
     
     public String displayInfo(){
+        
         return "My name is Chan Gaganjeet Singh";
+    }
+    
+    public void myData() {
+        System.out.println("My age is 21");
     }
 }
